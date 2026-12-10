@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "orbit-hub-146"
+version = "1.0.0"
+description = "AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.100.0",
+]
+
+[project.scripts]
+orbit-hub = "orbit_hub.app:main"
+
+[tool.setuptools.packages.find]
+include = ["orbit_hub*"]
