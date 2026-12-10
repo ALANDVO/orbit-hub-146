@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "current_feature": "orbit-hub-skeleton",
+  "features": [
+    {
+      "id": "orbit-hub-skeleton",
+      "title": "orbit-hub-146 skeleton",
+      "status": "done",
+      "acceptance": [
+        "FastAPI/React skeleton project structure",
+        "Project README with product description",
+        "Basic project configuration",
+        "Install script"
+      ],
+      "implementation": ["orbit_hub/app.py"],
+      "tests": ["orbit_hub/test_app.py"]
+    }
+  ]
+}
