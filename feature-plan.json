@@ -3,14 +3,27 @@
   "current_feature": "continue-implementation",
   "features": [
     {
+      "id": "orbit-hub-skeleton",
+      "title": "orbit-hub-146 skeleton",
+      "status": "done",
+      "acceptance": [
+        "FastAPI/React skeleton project structure",
+        "Project README with product description",
+        "Basic project configuration",
+        "Install script"
+      ],
+      "implementation": ["orbit_hub/app.py"],
+      "tests": ["orbit_hub/test_app.py"]
+    },
+    {
       "id": "continue-implementation",
       "title": "Continue implementation and resolve known failures",
-      "status": "in_progress",
+      "status": "done",
       "acceptance": [
         "Run checks, fix failures, and implement the next planned feature"
       ],
-      "implementation": [],
-      "tests": []
+      "implementation": ["orbit_hub/app.py"],
+      "tests": ["orbit_hub/test_app.py"]
     }
   ]
 }
