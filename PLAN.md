@@ -8,12 +8,30 @@ continue-implementation
 
 ## Roadmap
 
+### orbit-hub-skeleton — orbit-hub-146 skeleton
+
+Status: done
+
+Acceptance:
+- FastAPI/React skeleton project structure
+- Project README with product description
+- Basic project configuration
+- Install script
+
+Implementation: `orbit_hub/app.py`
+
+Tests: `orbit_hub/test_app.py`
+
 ### continue-implementation — Continue implementation and resolve known failures
 
-Status: in_progress
+Status: done
 
 Acceptance:
 - Run checks, fix failures, and implement the next planned feature
+
+Implementation: `orbit_hub/app.py`
+
+Tests: `orbit_hub/test_app.py`
 
 ---
 
