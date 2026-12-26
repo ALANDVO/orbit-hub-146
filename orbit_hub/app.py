@@ -34,3 +34,18 @@ async def status():
         "python_version": sys.version.split(" ")[0],
         "workdir": os.getcwd(),
     }
+
+
+@app.get("/search")
+async def search(q: str):
+    """Search across sources (mock implementation).
+    
+    Accepts a search query and returns a mock response structure
+    representing results from multiple sources.
+    """
+    return {
+        "query": q,
+        "results": [],
+        "source_count": 0,
+        "note": "Mock search - full multi-source implementation pending",
+    }

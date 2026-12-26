@@ -30,3 +30,15 @@ def test_status_endpoint():
     assert "environment" in data
     assert "python_version" in data
     assert "workdir" in data
+
+
+def test_search_endpoint():
+    """Test the mock search endpoint."""
+    client = TestClient(app)
+    response = client.get("/search?q=test+query")
+    assert response.status_code == 200
+    data = response.json()
+    assert data["query"] == "test query"
+    assert "results" in data
+    assert "source_count" in data
+    assert data["note"] == "Mock search - full multi-source implementation pending"

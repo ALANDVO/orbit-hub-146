@@ -33,6 +33,18 @@ Implementation: `orbit_hub/app.py`
 
 Tests: `orbit_hub/test_app.py`
 
+### add-mock-search — Add mock /search endpoint
+
+Status: in_progress
+
+Acceptance:
+- GET /search?q=<query> returns JSON with query, empty results, source_count=0, and note about mock status
+- Test validates the endpoint behavior
+
+Implementation: `orbit_hub/app.py`
+
+Tests: `orbit_hub/test_app.py`
+
 ---
 
 Alan Vo · [alanvo.net](https://alanvo.net) · [X: @alanvoasi](https://x.com/alanvoasi)
