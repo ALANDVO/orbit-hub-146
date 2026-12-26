@@ -24,6 +24,17 @@
       ],
       "implementation": ["orbit_hub/app.py"],
       "tests": ["orbit_hub/test_app.py"]
+    },
+    {
+      "id": "add-mock-search",
+      "title": "Add mock /search endpoint",
+      "status": "in_progress",
+      "acceptance": [
+        "GET /search?q=<query> returns JSON with query, empty results, source_count=0, and note about mock status",
+        "Test validates the endpoint behavior"
+      ],
+      "implementation": ["orbit_hub/app.py"],
+      "tests": ["orbit_hub/test_app.py"]
     }
   ]
 }
